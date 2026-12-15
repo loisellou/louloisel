@@ -11,11 +11,11 @@
 <meta property="og:title" content="Lou Loisel, photographie & direction artistique">
 <meta property="og:description" content="Photographe et directrice artistique basée à Lille.">
 <meta property="og:url" content="https://louloisel.com/">
-<meta property="og:image" content="https://louloisel.com/img/eva-1.jpg">
+<meta property="og:image" content="https://louloisel.com/eva-1.jpg">
 <meta property="og:locale" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="claude:search" content="Site portfolio de Lou Loisel, directrice artistique et photographe. Page d'accueil blanche avec un léger grain, le nom en noir imprimé dans le fond, le nom en double typographie et une grille en pointillés ; dessous, une bande de photos qui défile, puis une double bande de photos de bijoux, puis quatre photos d'une table en métal, puis une campagne photo pour un rappeur, puis une série autour d'une montre, puis un workshop mode, puis des polas d'un modèle, puis une campagne pour une marque de bière, puis une section à propos qui se déplie. Portfolio créatif, site personnel, book en ligne.">
-<link rel="preload" as="image" href="img/eva-1.jpg" fetchpriority="high">
+<link rel="preload" as="image" href="eva-1.jpg" fetchpriority="high">
 <style>
 :root{color-scheme:light;--bg:#fff;--ink:#1a1a1a;--soft:#7d7d7d;--line:rgba(0,0,0,.3);--f:"Helvetica Neue",Helvetica,Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}
@@ -162,7 +162,7 @@ br.gbr{display:none}#galT br.gbr{display:inline}
 <section class="work2" aria-label="La liberté de porter ce que l'on veut">
   <div class="jtrack" id="jtrack" tabindex="0"></div>
   <p class="cap2"><em>La liberté de porter ce que l'on veut</em><br class="gbr"> pour Justine Clenquet</p>
-  <div class="jvid"><video class="snd" src="vid/justine.mp4" poster="img/justine-poster.jpg" muted loop playsinline preload="metadata" controls></video></div>
+  <div class="jvid"><video class="snd" src="justine.mp4" poster="justine-poster.jpg" muted loop playsinline preload="metadata" controls></video></div>
   <div class="jvcap"><p>C'est autour d'un projet consacré à la marque de @justineclenquet que je réalise une série de photographies, une immersion et un fanzine explorant la notion de perte de repères, et l'effacement des catégories de genre à travers la fleur, les modèles androgynes, les matières, la transparence et les formes organiques, créant une confusion visuelle et brouillant les impressions entre le végétal et le corps.</p><p>Mon projet invite les regards à s'attarder sur le bijou plutôt que sur la personne qui le porte, laissant à chacun la liberté de se reconnaître et de porter ce qui lui plaît.</p></div>
 </section>
 <style>
@@ -317,9 +317,9 @@ footer .up:hover::after,footer .up:focus-visible::after{transform:scaleX(1)}
   <a href="#" class="mwhome" id="ipHome"><svg class="arr" viewBox="0 0 18 10" width="18" height="10" aria-hidden="true"><path d="M17 5H1M5.5 .5 1 5l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1"/></svg> accueil</a>
 <div class="otw">
   <div class="mwart">
-    <img class="aboutimg" src="img/about.jpg" alt="Planche : t-shirt Superposition N°1, carte open to work et broche Lou Loisel sur fond noir">
-    <div class="mwgirl" aria-hidden="true"><img src="img/mw-girl.jpg" alt=""></div>
-    <img class="mwpin" src="img/mw-pin.png" alt="" aria-hidden="true">
+    <img class="aboutimg" src="about.jpg" alt="Planche : t-shirt Superposition N°1, carte open to work et broche Lou Loisel sur fond noir">
+    <div class="mwgirl" aria-hidden="true"><img src="mw-girl.jpg" alt=""></div>
+    <img class="mwpin" src="mw-pin.png" alt="" aria-hidden="true">
   </div>
 </div>
   <div class="ipbio"></div>
@@ -351,60 +351,60 @@ function scroller(track,speed){
 
 const photos=[['eva-1','Eva, bras levés dans une veste à poils longs, rai de lumière'],['eva-3','Eva les yeux fermés, joue contre la veste'],['eva-5','Eva assise au sol sur un parquet en chevrons'],['eva-6','Eva sur un canapé bleu, bras levés dans la lumière'],['eva-4','Eva allongée, vue de dessus, dans la lumière'],['eva-2','Eva allongée sur un canapé en velours bleu']];
 const track=document.getElementById('track');
-const eone=photos.map(([f,a],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" draggable="false" decoding="async"${i<3?' fetchpriority="high"':''}>`).join('');
+const eone=photos.map(([f,a],i)=>`<img src="${f}.jpg" alt="${esc(a)}" draggable="false" decoding="async"${i<3?' fetchpriority="high"':''}>`).join('');
 track.innerHTML=`<div class="eset">${eone}</div><div class="eset" aria-hidden="true">${eone.replace(/alt="[^"]*"/g,'alt=""')}</div>`;
 scroller(track,38);
 
 const jc=[['jc-02','Oreille et collier de chaînes'],['jc-01','Chaînes argent et boules sur fond gris'],['jc-04','Créoles posées dans un fruit ouvert'],['jc-05','Profil, bracelet de chaînes'],['jc-12','Ras de cou serti'],['jc-07','Créoles serties et fleurs séchées'],['jc-11','Chaînes argent et or, étiquette'],['jc-10','Main et bague épingle'],['jc-08','Main sur le visage, chaîne au poignet'],['jc-06','Planche trame grise, boucles nouées'],['jc-09','Bague épingle et reflet'],['jc-14','Collier chaînes dorées'],['jc-03','Planche texture jaune'],['jc-13','Amas de chaînes']];
 const jt=document.getElementById('jtrack');
-const jone=jc.map(([f,a],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
+const jone=jc.map(([f,a],i)=>`<img src="${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
 jt.innerHTML=`<div class="jset">${jone}</div><div class="jset" aria-hidden="true">${jone.replace(/alt="[^"]*"/g,'alt=""')}</div>`;
 scroller(jt,30);
 
 const tb=[['tb-2','Logo CLNQT découpé dans le métal'],['tb-3','Pied de la table en métal brossé avec le logo CLNQT'],['tb-1','Maëlan Meyer posant les mains sur la table en métal, sous des gaines argentées'],['tb-4',"Détail de l'angle plié de la table"]];
 const tt=document.getElementById('ttrack');
-tt.innerHTML=tb.map(([f,a],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" data-i="${i}" loading="lazy">`).join('');
+tt.innerHTML=tb.map(([f,a],i)=>`<img src="${f}.jpg" alt="${esc(a)}" data-i="${i}" loading="lazy">`).join('');
 const zp=[['zp-2','Mains, briquet Zephir et joint'],['zp-3','Zéphir dans la fumée, fond sombre'],['zp-1','Zéphir debout sur une colline, ciel bleu'],['zp-4','Feuille de plante en macro sur fond noir'],['zp-5','Zéphir les bras croisés dans un nuage de fumée'],['zp-6','Gros plan du visage de Zéphir'],['zp-7','Zéphir accroupi sur la colline, ciel bleu'],['zp-8','Zéphir, mains sur le gilet, fond bleu']];
 const zt=document.getElementById('ztrack');
-const zone=zp.map(([f,a],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
+const zone=zp.map(([f,a],i)=>`<img src="${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
 zt.innerHTML=`<div class="eset">${zone}</div><div class="eset" aria-hidden="true">${zone.replace(/alt="[^"]*"/g,'alt=""')}</div>`;
 scroller(zt,36);
 const bw=[['bw-1','Montre posée sur une bouteille en verre'],['bw-2','Femme au téléphone de bureau, montre au poignet'],['bw-3','Montre accrochée à une corbeille noire, rouge à lèvres'],['bw-4','Femme en costume et cravate, montre au poignet'],['bw-5','Montre sur un téléphone de bureau, gélules rouges'],['bw-6','Main ajustant la cravate, montre au poignet']];
 const bt=document.getElementById('btrack');
-const bone=bw.map(([f,a],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
+const bone=bw.map(([f,a],i)=>`<img src="${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
 bt.innerHTML=`<div class="eset">${bone}</div><div class="eset" aria-hidden="true">${bone.replace(/alt="[^"]*"/g,'alt=""')}</div>`;
 scroller(bt,36);
 const wm=[['wm-1','Modèle en robe imprimée devant une bâche bleue'],['wm-2','Modèle capuche noire et pendentif, fond sombre'],['wm-3','Modèle de profil contre un mur de béton'],['wm-4','Profil avec foulard imprimé, fond sombre'],['wm-5','Modèle à genoux devant la bâche bleue'],['wm-6','Modèle gant résille noir sur le visage'],['wm-7','Modèle de face contre le mur de béton'],['wm-8','Deux modèles, gant résille et pendentif'],['wm-9','Portrait serré devant la bâche bleue']];
 const wt=document.getElementById('wtrack');
-const wone=wm.map(([f,a],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
+const wone=wm.map(([f,a],i)=>`<img src="${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
 wt.innerHTML=`<div class="eset">${wone}</div><div class="eset" aria-hidden="true">${wone.replace(/alt="[^"]*"/g,'alt=""')}</div>`;
 scroller(wt,36);
 const jn=[['jn-5','John assis sur les marches de l\'escalier'],['jn-4','Portrait de trois quarts de John, fond clair'],['jn-1','John assis sur la rambarde d\'un escalier en colimaçon'],['jn-3','Portrait de face de John, fond clair']];
 const jnt=document.getElementById('jntrack');
-const jnone=jn.map(([f,a],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
+const jnone=jn.map(([f,a],i)=>`<img src="${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
 jnt.innerHTML=`<div class="eset">${jnone}</div><div class="eset" aria-hidden="true">${jnone.replace(/alt="[^"]*"/g,'alt=""')}</div>`;
 scroller(jnt,36);
 const nb=[['nb-1','Femme en rose tenant un chien et une canette Pico Bello'],['nb-2','Femme au masque en tissu au bord de la piscine, canette Delta IPA'],['nb-3','Canettes Pico Bello sur un matelas gonflable rose'],['nb-4','Canette Let\'s Dance tenue au soleil, au bord de la piscine']];
 const nbt=document.getElementById('nbtrack');
-const nbone=nb.map(([f,a],i)=>`<img src="img/${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
+const nbone=nb.map(([f,a],i)=>`<img src="${f}.jpg" alt="${esc(a)}" loading="lazy" decoding="async" data-i="${i}" draggable="false">`).join('');
 nbt.innerHTML=`<div class="eset">${nbone}</div><div class="eset" aria-hidden="true">${nbone.replace(/alt="[^"]*"/g,'alt=""')}</div>`;
 scroller(nbt,36);
 const lb=document.getElementById('lb'),lbImg=document.getElementById('lbImg');let li=0,list=[];
 const openLb=(l,i)=>{list=l;li=(i+list.length)%list.length;lbImg.src=list[li][0];lbImg.alt=list[li][1];lb.classList.toggle('tall',(AR[list[li][0].split('/').pop().replace('.jpg','')]||1)<.45);lb.scrollTop=0;lb.classList.add('on');document.body.style.overflow='hidden'};
 const closeLb=()=>{lb.classList.remove('on');document.body.style.overflow=''};
-const jlist=jc.map(([f,a])=>[`img/${f}.jpg`,a]);
+const jlist=jc.map(([f,a])=>[`${f}.jpg`,a]);
 jt.addEventListener('click',e=>{const im=e.target.closest('img');if(!im||jt.moved)return;openLb(jlist,+im.dataset.i)});
-const tlist=tb.map(([f,a])=>[`img/${f}.jpg`,a]);
+const tlist=tb.map(([f,a])=>[`${f}.jpg`,a]);
 tt.addEventListener('click',e=>{const im=e.target.closest('img');if(!im)return;openLb(tlist,+im.dataset.i)});
-const zlist=zp.map(([f,a])=>[`img/${f}.jpg`,a]);
+const zlist=zp.map(([f,a])=>[`${f}.jpg`,a]);
 zt.addEventListener('click',e=>{const im=e.target.closest('img');if(!im||zt.moved)return;openLb(zlist,+im.dataset.i)});
-const blist=bw.map(([f,a])=>[`img/${f}.jpg`,a]);
+const blist=bw.map(([f,a])=>[`${f}.jpg`,a]);
 bt.addEventListener('click',e=>{const im=e.target.closest('img');if(!im||bt.moved)return;openLb(blist,+im.dataset.i)});
-const wlist=wm.map(([f,a])=>[`img/${f}.jpg`,a]);
+const wlist=wm.map(([f,a])=>[`${f}.jpg`,a]);
 wt.addEventListener('click',e=>{const im=e.target.closest('img');if(!im||wt.moved)return;openLb(wlist,+im.dataset.i)});
-const jnlist=jn.map(([f,a])=>[`img/${f}.jpg`,a]);
+const jnlist=jn.map(([f,a])=>[`${f}.jpg`,a]);
 jnt.addEventListener('click',e=>{const im=e.target.closest('img');if(!im||jnt.moved)return;openLb(jnlist,+im.dataset.i)});
-const nblist=nb.map(([f,a])=>[`img/${f}.jpg`,a]);
+const nblist=nb.map(([f,a])=>[`${f}.jpg`,a]);
 nbt.addEventListener('click',e=>{const im=e.target.closest('img');if(!im||nbt.moved)return;openLb(nblist,+im.dataset.i)});
 lbImg.addEventListener('click',e=>{e.stopPropagation();if(lb.classList.contains('tall')&&list.length<2)return closeLb();openLb(list,li+1)});
 lb.addEventListener('click',closeLb);document.getElementById('lbClose').addEventListener('click',closeLb);
@@ -430,7 +430,7 @@ const clamp2=()=>Math.max(24,Math.min(60,innerWidth*.04));
 const layout=()=>{const mob=innerWidth<=700,g=mob?6:12,h0=mob?150:330;
  mwc.querySelectorAll('.jrows').forEach(el=>{const [ci,pi]=el.dataset.k.split('-').map(Number);const its=mwData[ci][1][pi][1];
   {const opt=mwData[ci][1][pi].opt||{};if(opt.pair){const box=el.closest('.mwpair'),pg=mob?12:clamp2(),ps=mwData[ci][1];const sa=ps.reduce((x,p)=>x+(AR[p[1][0][0]]||1),0);const Wt=Math.min(box.clientWidth-(mob?32:0),mob?1e9:innerHeight*.9*1.3944);const H=(Wt-pg*(ps.length-1))/sa;const f=its[0][0],a=AR[f]||1;
-   box.style.gap=pg+'px';el.innerHTML=`<img src="img/mw/${f}.jpg" alt="${esc(its[0][1])}" data-i="0" loading="lazy" style="width:${(a*H).toFixed(2)}px;height:${H.toFixed(2)}px;display:block;margin:0 auto">`;el.parentNode.style.width=(a*H).toFixed(2)+'px';return}}
+   box.style.gap=pg+'px';el.innerHTML=`<img src="${f}.jpg" alt="${esc(its[0][1])}" data-i="0" loading="lazy" style="width:${(a*H).toFixed(2)}px;height:${H.toFixed(2)}px;display:block;margin:0 auto">`;el.parentNode.style.width=(a*H).toFixed(2)+'px';return}}
   const cs=getComputedStyle(el),W0=el.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);if(W0<=0)return;const hmax=innerHeight*(mob?.85:.9);const W=(mob||(mwData[ci][1][pi].opt||{}).full)?W0:Math.min(W0,innerHeight*.9*1.3944);const ars=its.map(it=>AR[it[0]]||1);const tot=ars.reduce((x,y)=>x+y,0);
   let k=Math.max(1,Math.round((tot*h0+(its.length-1)*g)/W));
   if(mob&&its.length>1)k=Math.max(k,Math.ceil(its.length/3),Math.ceil(300*tot/W));
@@ -443,7 +443,7 @@ const layout=()=>{const mob=innerWidth<=700,g=mob?6:12,h0=mob?150:330;
   const plan=mob?(opt.mplan||opt.plan):(opt.dplan||opt.plan);
   if(plan){let n2=0;const ix=its.map(it=>it[0].startsWith('v:')?-1:n2++);const cap=(opt.nocap||!mob)?1e9:hmax;let Wc=mob?Math.min(W,opt.maxw||W):Math.min(W,opt.dw||W);
    if(mob)plan.forEach(([type,ids])=>{if(type==='row'){const sa=ids.reduce((x,i)=>x+ars[i],0);Wc=Math.min(Wc,cap*sa+g*(ids.length-1))}else{const a0=ars[ids[0]],rest=ids.slice(1),sInv=rest.reduce((x,i)=>x+1/ars[i],0),m=rest.length;const k=(1+a0*sInv)/sInv;Wc=Math.min(Wc,(cap-g*(m-1))*k+g+a0*g*(m-1))}});
-   const im=(i,w,h)=>{const f=its[i][0];w=w.toFixed(2);h=h.toFixed(2);return f.startsWith('v:')?`<video src="vid/${f.slice(2)}.mp4" poster="img/mw/${f.slice(2)}-poster.jpg" class="snd" muted loop playsinline preload="metadata"${f==='v:dyptique'?' controls':''} style="width:${w}px;height:${h}px"></video>`:`<img src="img/mw/${f}.jpg" alt="${esc(its[i][1])}" data-i="${ix[i]}" loading="lazy" style="width:${w}px;height:${h}px">`};
+   const im=(i,w,h)=>{const f=its[i][0];w=w.toFixed(2);h=h.toFixed(2);return f.startsWith('v:')?`<video src="${f.slice(2)}.mp4" poster="${f.slice(2)}-poster.jpg" class="snd" muted loop playsinline preload="metadata"${f==='v:dyptique'?' controls':''} style="width:${w}px;height:${h}px"></video>`:`<img src="${f}.jpg" alt="${esc(its[i][1])}" data-i="${ix[i]}" loading="lazy" style="width:${w}px;height:${h}px">`};
    el.innerHTML=`<div style="width:${Wc}px;margin:0 auto">`+plan.map(([type,ids])=>{
     if(type==='feat'){const a0=ars[ids[0]],rest=ids.slice(1),sInv=rest.reduce((x,i)=>x+1/ars[i],0),m=rest.length;
      let cw=(Wc-g-a0*g*(m-1))/(a0*sInv+1),H=cw*sInv+g*(m-1);const sc=Math.min(1,cap/H);cw*=sc;H*=sc;
@@ -453,14 +453,14 @@ const layout=()=>{const mob=innerWidth<=700,g=mob?6:12,h0=mob?150:330;
   let n=0;const idx=its.map(it=>it[0].startsWith('v:')?-1:n++);
   el.innerHTML=`<div style="width:${W}px;margin:0 auto">`+rows.map(r=>{const sa=r.reduce((x,i)=>x+ars[i],0);const h=mob?Math.min(hmax,(W-g*(r.length-1))/sa):(W-g*(r.length-1))/sa;
    return `<div class="jrow" style="gap:${g}px;margin-bottom:${g}px">${r.map(i=>{const f=its[i][0],w=(ars[i]*h).toFixed(2),hh=h.toFixed(2);
-    return f.startsWith('v:')?`<video src="vid/${f.slice(2)}.mp4" poster="img/mw/${f.slice(2)}-poster.jpg" class="snd" muted loop playsinline preload="metadata"${f==='v:dyptique'?' controls':''} style="width:${w}px;height:${hh}px"></video>`:`<img src="img/mw/${f}.jpg" alt="${esc(its[i][1])}" data-i="${idx[i]}" loading="lazy" style="width:${w}px;height:${hh}px">`}).join('')}</div>`}).join('')+`</div>`})};
+    return f.startsWith('v:')?`<video src="${f.slice(2)}.mp4" poster="${f.slice(2)}-poster.jpg" class="snd" muted loop playsinline preload="metadata"${f==='v:dyptique'?' controls':''} style="width:${w}px;height:${hh}px"></video>`:`<img src="${f}.jpg" alt="${esc(its[i][1])}" data-i="${idx[i]}" loading="lazy" style="width:${w}px;height:${hh}px">`}).join('')}</div>`}).join('')+`</div>`})};
 layout();let lt,lw=innerWidth;addEventListener('resize',()=>{if(innerWidth===lw&&innerWidth<=700)return;lw=innerWidth;clearTimeout(lt);lt=setTimeout(layout,120)});
-mwc.querySelectorAll('.jrows').forEach(t=>{const [ci,pi]=t.dataset.k.split('-').map(Number);const l=mwData[ci][1][pi][1].filter(x=>!x[0].startsWith('v:')).map(([f,a])=>[`img/mw/${f}.jpg`,a]);
+mwc.querySelectorAll('.jrows').forEach(t=>{const [ci,pi]=t.dataset.k.split('-').map(Number);const l=mwData[ci][1][pi][1].filter(x=>!x[0].startsWith('v:')).map(([f,a])=>[`${f}.jpg`,a]);
  t.addEventListener('click',e=>{const im=e.target.closest('img');if(im)openLb(l,+im.dataset.i)})});
 mwc.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.go).scrollIntoView({behavior:reduce?'auto':'smooth'})}));
 {const mqm=matchMedia('(max-width:700px)'),gal=document.getElementById('gal'),galB=document.getElementById('galB'),galT=document.getElementById('galT');
 const closeG=()=>{galB.querySelectorAll('video').forEach(v=>v.pause());gal.classList.remove('on');document.body.style.overflow=''};
-const openG=(title,imgs,vid)=>{galT.innerHTML=title;galB.innerHTML=(vid?`<video src="vid/${vid}.mp4" poster="img/${vid}-poster.jpg" controls playsinline preload="auto"></video>`:'')+(vid==='justine'?'<div class="gtext">'+document.querySelector('.jvcap').innerHTML+'</div>':'')+imgs.map(([src,alt])=>`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">`).join('');const v=galB.querySelector('video');if(v){v.muted=false;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})})}gal.scrollTop=0;gal.classList.add('on');document.body.style.overflow='hidden';if(location.hash!=='#galerie')history.pushState(null,'','#galerie')};
+const openG=(title,imgs,vid)=>{galT.innerHTML=title;galB.innerHTML=(vid?`<video src="${vid}.mp4" poster="${vid}-poster.jpg" controls playsinline preload="auto"></video>`:'')+(vid==='justine'?'<div class="gtext">'+document.querySelector('.jvcap').innerHTML+'</div>':'')+imgs.map(([src,alt])=>`<img src="${esc(src)}" alt="${esc(alt)}" loading="lazy">`).join('');const v=galB.querySelector('video');if(v){v.muted=false;v.play().catch(()=>{v.muted=true;v.play().catch(()=>{})})}gal.scrollTop=0;gal.classList.add('on');document.body.style.overflow='hidden';if(location.hash!=='#galerie')history.pushState(null,'','#galerie')};
 document.getElementById('galX').addEventListener('click',()=>{if(location.hash==='#galerie')history.back();else closeG()});
 addEventListener('hashchange',()=>{if(location.hash!=='#galerie')closeG()});
 ['track','jtrack','ttrack','ztrack','btrack','wtrack','jntrack','nbtrack'].forEach(id=>{const el=document.getElementById(id);if(!el)return;
