@@ -204,7 +204,7 @@ const capTone=a=>{const img=a.querySelector('img'),cp=a.querySelector('.cp');if(
 document.querySelectorAll('.gr a').forEach(capTone);
 const nm=document.getElementById('nm'),nv=document.getElementById('nv');
 const headTone=()=>{[[nm,20,20],[nv,innerWidth-40,18]].forEach(([el,x,y])=>{el.style.visibility='hidden';const u=document.elementFromPoint(x,y);el.style.visibility='';const img=u&&u.closest('.gr a')?u.closest('.gr a').querySelector('img'):null;let t='k';if(img&&img.naturalWidth){const r=img.getBoundingClientRect();const l=lumOf(img,Math.max(0,(x-60-r.left)/r.width),Math.max(0,(y-12-r.top)/r.height),120/r.width,30/r.height);t=tone(l)}el.classList.toggle('w',t==='w');el.classList.toggle('g',t==='g')})};
-addEventListener('resize',()=>document.querySelectorAll('.gr a').forEach(capTone));let tq=0;addEventListener('scroll',()=>{if(!tq)tq=requestAnimationFrame(()=>{tq=0;headTone()})},{passive:true});
+let ctw=innerWidth;addEventListener('resize',()=>{if(innerWidth===ctw)return;ctw=innerWidth;document.querySelectorAll('.gr a').forEach(capTone)});let tq=0;addEventListener('scroll',()=>{if(!tq)tq=requestAnimationFrame(()=>{tq=0;headTone()})},{passive:true});
 document.querySelectorAll('.gr img').forEach(i=>i.addEventListener('load',headTone,{once:true}));
 
 const V=['home','more-work','contact','proj'].map(id=>document.getElementById(id));
@@ -226,7 +226,7 @@ const size=()=>{if(!cur||!cur.rows||(cur.auto&&innerWidth<=700))return;const S=d
  S.querySelectorAll('.r').forEach(r=>{const set=(e,w,h)=>{e.style.width=w.toFixed(1)+'px';e.style.height=h.toFixed(1)+'px'};
   if(r.dataset.r){const ix=r.dataset.r.split(',').map(Number),els=[...r.children];const sa=ix.reduce((q,j)=>q+ar(cur.items[j]),0);let H=(W-g*(ix.length-1))/sa;const w0=ix.length===1&&sa<.6?Math.min(W,900):(ix.length===1&&sa<1&&cur.auto?(W-g)/2:W);if(w0<W)H=w0/sa;els.forEach((e,n)=>set(e,ar(cur.items[ix[n]])*H,H))}
   else{const [a,b,c]=r.dataset.f.split(',').map(Number);const A=ar(cur.items[a]),Sm=1/ar(cur.items[b])+1/ar(cur.items[c]);const H=(W-g+g/Sm)/(A+1/Sm),w2=(H-g)/Sm;set(r.children[0],A*H,H);r.querySelector('.cl').style.width=w2+'px';[...r.querySelector('.cl').children].forEach((e,n)=>set(e,w2,w2/ar(cur.items[[b,c][n]])))}})};
-let rzt;addEventListener('resize',()=>{clearTimeout(rzt);rzt=setTimeout(()=>{if(location.hash.startsWith('#p-'))proj(location.hash.slice(3))},200)});
+let rzt,rzw=innerWidth;addEventListener('resize',()=>{if(innerWidth===rzw)return;rzw=innerWidth;clearTimeout(rzt);rzt=setTimeout(()=>{if(location.hash.startsWith('#p-'))proj(location.hash.slice(3))},200)});
 const pos={};let curV='home';addEventListener('scroll',()=>{if(curV==='home'||curV==='more-work')pos[curV]=scrollY},{passive:true});
 const route=()=>{const h=location.hash.slice(1);document.querySelectorAll('video').forEach(v=>v.pause());lb.classList.remove('on');
  const v=h.startsWith('p-')?'proj':(['more-work','contact'].includes(h)?h:'home');curV=v;
